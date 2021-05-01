@@ -13,4 +13,8 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/shuriken.png)|Shuriken|14|Projectile discret originaire d'Asie| minecraft:snowball
 |![item](https://github.com/zelytra/Histeria/blob/master/img/loto_ticket.png)|Lottery ticket|35|Uniquement en vente, gain d'argent aléatoire| minecraft:paper
 |![item](https://github.com/zelytra/Histeria/blob/master/img/alpin_hook.png)|Alpin hook|39|Permet l'ascension de toute surface verticale| minecraft:stone_pickaxe
-|![item](https://github.com/zelytra/Histeria/blob/master/img/unclaim_finder.png)|Unclaim finder|39|Cet item vous indique le nombre de coffres dans zone de 128x128 autour de vous| minecraft:compass
+|![item](https://github.com/zelytra/Histeria/blob/master/img/unclaim_finder_00.png)|Unclaim finder|40|Cet item vous indique le nombre de coffres dans zone de 128x128 autour de vous| minecraft:compass
+|![item](https://github.com/zelytra/Histeria/blob/master/img/vote_key.png)|Vote key|10|Obtenable via Kit Vote, Utilisable sur la LootBox| minecraft:ghast_tear
+|![item](https://github.com/zelytra/Histeria/blob/master/img/diamond_key.png)|Diamond key|36|Obtenable via Kit Lord, Utilisable sur la LootBox| minecraft:ghast_tear
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_key.png)|Histerite key|11|Obtenable via Kit Monarch, Utilisable sur la LootBox| minecraft:ghast_tear
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_key.png)|Nocturite key|12|Obtenable via Kit Demigod, Utilisable sur la LootBox| minecraft:ghast_tear

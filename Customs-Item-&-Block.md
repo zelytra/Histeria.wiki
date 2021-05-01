@@ -6,4 +6,5 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/bubble_wand.png)|Bubblewand|4|évapore tout liquide dans une zone de 7x7x7| minecraft:stick
 |![item](https://github.com/zelytra/Histeria/blob/master/img/obsidian_breaker.png)|Obsidian breaker|32|Casse l'obsidian et 1 chance sur 8 de casser la Reinforced Obsidian| minecraft:stick
 |![item](https://github.com/zelytra/Histeria/blob/master/img/chest_explorer.png)|Chest explorer|31|Permet d'ouvrir un coffre dans une zone claim| minecraft:stick
-|![item](https://github.com/zelytra/Histeria/blob/master/img/cobblestone_compress.png)|Chest explorer|31|Permet d'ouvrir un coffre dans une zone claim| minecraft:stick
+|![item](https://github.com/zelytra/Histeria/blob/master/img/cobble_compress.png)|Compress cobblestone|31|Utilisable sur la Crushing Table pour récupérer des ressources| minecraft:phatom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/xp_orb.png)|Xp orb|31|Cet item permet de stoquer son xp| minecraft:phatom_membrane

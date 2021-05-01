@@ -11,4 +11,6 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/dragon_wings.png)|Dragon wings||Cet item à le même fonctionnement que les elytras vanilla| minecraft:elytra
 |![item](https://github.com/zelytra/Histeria/blob/master/img/dynamite.png)|Dynamite|13|Projectile explosif hautement instable| minecraft:snowball
 |![item](https://github.com/zelytra/Histeria/blob/master/img/shuriken.png)|Shuriken|14|Projectile discret originaire d'Asie| minecraft:snowball
-|![item](https://github.com/zelytra/Histeria/blob/master/img/ticket_lottery-.png)|Lottery ticket|35|Uniquement en vente, gain d'argent aléatoire| minecraft:paper
+|![item](https://github.com/zelytra/Histeria/blob/master/img/loto_ticket.png)|Lottery ticket|35|Uniquement en vente, gain d'argent aléatoire| minecraft:paper
+|![item](https://github.com/zelytra/Histeria/blob/master/img/alpin_hook.png)|Alpin hook|39|Permet l'ascension de toute surface verticale| minecraft:stone_pickaxe
+|![item](https://github.com/zelytra/Histeria/blob/master/img/unclaim_finder.png)|Unclaim finder|39|Cet item vous indique le nombre de coffres dans zone de 128x128 autour de vous| minecraft:compass

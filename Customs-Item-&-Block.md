@@ -8,7 +8,7 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/chest_explorer.png)|Chest explorer|31|Permet d'ouvrir un coffre dans une zone claim| minecraft:stick
 |![item](https://github.com/zelytra/Histeria/blob/master/img/cobble_compress.png)|Compress cobblestone|9|Utilisable sur la Crushing Table pour récupérer des ressources| minecraft:phatom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/xp_orb.png)|Xp orb|19|Cet item permet de stoquer son xp| minecraft:phatom_membrane
-|![item](https://github.com/zelytra/Histeria/blob/master/img/dragon_wings.png)|Dragon wings||Cet item à le même fonctionnement que les elytras vanilla| minecraft:elytra
+|![item](https://github.com/zelytra/Histeria/blob/master/img/dragon_wings.png)|Dragon wings|39|Cet item à le même fonctionnement que les elytras vanilla| minecraft:elytra
 |![item](https://github.com/zelytra/Histeria/blob/master/img/dynamite.png)|Dynamite|13|Projectile explosif hautement instable| minecraft:snowball
 |![item](https://github.com/zelytra/Histeria/blob/master/img/shuriken.png)|Shuriken|14|Projectile discret originaire d'Asie| minecraft:snowball
 |![item](https://github.com/zelytra/Histeria/blob/master/img/loto_ticket.png)|Lottery ticket|35|Uniquement en vente, gain d'argent aléatoire| minecraft:paper
@@ -18,3 +18,15 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/diamond_key.png)|Diamond key|36|Obtenable via Kit Lord, Utilisable sur la LootBox| minecraft:ghast_tear
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_key.png)|Histerite key|11|Obtenable via Kit Monarch, Utilisable sur la LootBox| minecraft:ghast_tear
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_key.png)|Nocturite key|12|Obtenable via Kit Demigod, Utilisable sur la LootBox| minecraft:ghast_tear
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_sword.png)|Nocturite sword|30|Durabilité: 3600. Pouvoir: projette toute entité alentour| minecraft:golden_sword
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_sword.png)|Histerite sword|28|Durabilité: 2800| minecraft:golden_sword
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_pickaxe.png)|Histerite pickaxe|5|Durabilité: 3000. Casse une colonne de deux blocs de haut| minecraft:golden_pickaxe
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_axe.png)|Histerite axe|41|Durabilité: 2900. Casse une colonne de bois continue| minecraft:golden_axe
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_shovel.png)|Histerite shovel|38|Durabilité: 2900. Creuse une zone plate de 5x5| minecraft:golden_shovel
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_hoe.png)|Histerite hoe|37|Durabilité: 2900. Laboure une zone de: 5x5 (Clic Droit); 10x1 (Sneak+Clic Droit)| minecraft:golden_hoe
+|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|Hammer|9|Durabilité: 3500. Casse une zone cube de 3x3x3| minecraft:netherite_pickaxe
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_nugget.png)|Histerite nugget|47|Permet de crafter des lingots d'histerite| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|Histerite ingot|15|Permet de crafter des crystals en histerite| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_crystal.png)|Histerite crystal|8|Permet de crafter des histerite core| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_core.png)|Histerite core|34|Permet de crafter des.. à bah rien en fait| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_stick.png)|Histerite stick|33|Permet de crafter des outils en histerite| minecraft:phantom_membrane

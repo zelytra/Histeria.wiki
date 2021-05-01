@@ -1,3 +1,6 @@
 |Image|Name| CMD*| Specifications| Vanilla Item  
 |------|------|-----|-----|-----    
 |![item](https://github.com/zelytra/Histeria/blob/master/img/healstick.png)|Healstick|3|Rend un total de quatre coeurs| minecraft:stick
+|![item](https://github.com/zelytra/Histeria/blob/master/img/speedstick.png)|Speedstick|2|Applique un effet de Speed III pendant 10 sec| minecraft:stick
+|![item](https://github.com/zelytra/Histeria/blob/master/img/jumpstick.png)|Jumpstick|1|Applique un effet de Jump Boost III pendant 10 sec| minecraft:stick
+|![item](https://github.com/zelytra/Histeria/blob/master/img/bubble_wand.png)|Bubblewand|4|évapore tout liquide dans une zone de 7x7x7| minecraft:stick

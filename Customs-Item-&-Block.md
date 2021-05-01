@@ -26,7 +26,13 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_hoe.png)|Histerite hoe|37|Durabilité: 2900. Laboure une zone de: 5x5 (Clic Droit); 10x1 (Sneak+Clic Droit)| minecraft:golden_hoe
 |![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|Hammer|9|Durabilité: 3500. Casse une zone cube de 3x3x3| minecraft:netherite_pickaxe
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_nugget.png)|Histerite nugget|47|Permet de crafter des lingots d'histerite| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|Histerite ingot|15|Permet de crafter des crystals en histerite| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|Histerite ingot|15|Permet de crafter des blocks en histerite| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_crystal.png)|Histerite crystal|8|Permet de crafter des histerite core| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_core.png)|Histerite core|34|Permet de crafter des.. à bah rien en fait| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_stick.png)|Histerite stick|33|Permet de crafter des outils en histerite| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_apple.png)|Histerite apple|29|Octroie un effet d'absorption et de regénération| minecraft:golden_apple
+|![item](https://github.com/zelytra/Histeria/blob/master/img/red_matter.png)|Red matter|50|Allez checker le shop 2 sec...| minecraft:apple
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_nugget.png)|Nocturite nugget|48|Générée à partir du Nocturite Generator| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_ingot.png)|Nocturite ingot|16|Permet de crafter le block en nocturite| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|Nocturite crystal|7|Permet de crafter le nocturite core| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_core.png)|Nocturite core|49|Permet de crafter le générateur à nocturite| minecraft:phantom_membrane

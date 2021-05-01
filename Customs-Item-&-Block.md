@@ -36,3 +36,11 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_ingot.png)|Nocturite ingot|16|Permet de crafter le block en nocturite| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|Nocturite crystal|7|Permet de crafter le nocturite core| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_core.png)|Nocturite core|49|Permet de crafter le générateur à nocturite| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_helmet.png)|Histerite helmet|20|Durabilité: 1600. Effet: Night Vision| minecraft:leather_helmet
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_chestplate.png)|Histerite chestplate|22|Durabilité: 1800| minecraft:leather_chestplate
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_leggings.png)|Histerite leggings|24|Durabilité: 1700. Effet: Speed I| minecraft:leather_leggings
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_boots.png)|Histerite boots|26|Durabilité: 1500| minecraft:leather_boots
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_helmet.png)|Nocturite helmet|21|Durabilité: 3000. Effet: Night Vision et Water Breathing| minecraft:chainmail_helmet
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_chestplate.png)|Nocturite chestplate|23|Durabilité: 3200. Effet: Résistance| minecraft:chainmail_chestplate
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_leggings.png)|Nocturite leggings|25|Durabilité: 3100. Effet: Speed III| minecraft:chainmail_leggings
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)|Nocturite boots|27|Durabilité: 2900. Effet: double jump| minecraft:chainmail_boots

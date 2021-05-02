@@ -61,4 +61,4 @@ _*CMD : Custom Model Data_
 
 |Image|Name| Specifications| Vanilla Block
 |------|------|-----|-----
-|![item](https://github.com/zelytra/Histeria/blob/master/img/lucky_block.png)|LuckyBlock|nananananana| minecraft:elytra
+|![item](https://github.com/zelytra/Histeria/blob/master/img/cave_block.png)|LuckyBlock|nananananana| minecraft:elytra

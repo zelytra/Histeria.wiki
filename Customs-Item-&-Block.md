@@ -9,8 +9,8 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Histeria/blob/master/img/bubble_wand.png)|Bubblewand|4|évapore tout liquide dans une zone de 7x7x7| minecraft:stick
 |![item](https://github.com/zelytra/Histeria/blob/master/img/obsidian_breaker.png)|Obsidian breaker|32|Casse l'obsidian et 1 chance sur 8 de casser la Reinforced Obsidian| minecraft:stick
 |![item](https://github.com/zelytra/Histeria/blob/master/img/chest_explorer.png)|Chest explorer|31|Permet d'ouvrir un coffre dans une zone claim| minecraft:stick
-|![item](https://github.com/zelytra/Histeria/blob/master/img/cobble_compress.png)|Compress cobblestone|9|Utilisable sur la Crushing Table pour récupérer des ressources| minecraft:phatom_membrane
-|![item](https://github.com/zelytra/Histeria/blob/master/img/xp_orb.png)|Xp orb|19|Cet item permet de stoquer son xp| minecraft:phatom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/cobble_compress.png)|Compress cobblestone|9|Utilisable sur la Crushing Table pour récupérer des ressources| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Histeria/blob/master/img/xp_orb.png)|Xp orb|19|Cet item permet de stoquer son xp| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/dynamite.png)|Dynamite|13|Projectile explosif hautement instable| minecraft:snowball
 |![item](https://github.com/zelytra/Histeria/blob/master/img/shuriken.png)|Shuriken|14|Projectile discret originaire d'Asie| minecraft:snowball
 |![item](https://github.com/zelytra/Histeria/blob/master/img/loto_ticket.png)|Lottery ticket|35|Uniquement en vente, gain d'argent aléatoire| minecraft:paper

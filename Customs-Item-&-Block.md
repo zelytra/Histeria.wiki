@@ -61,4 +61,4 @@ _*CMD : Custom Model Data_
 
 |Image|Name| Specifications| Vanilla Block
 |------|------|-----|-----
-|![item](https://github.com/zelytra/Histeria/blob/master/img/dragon_wings.png)|Dragon wings|Cet item à le même fonctionnement que les elytras vanilla| minecraft:elytra
+|![item](https://github.com/zelytra/Histeria/blob/master/img/lucky_block.png)|LuckyBlock|nananananana| minecraft:elytra

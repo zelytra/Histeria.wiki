@@ -61,4 +61,13 @@ _*CMD : Custom Model Data_
 
 |Image|Name| Specifications| Vanilla Block
 |------|------|-----|-----
-|![item](https://github.com/zelytra/Histeria/blob/master/img/cave_block.png)|LuckyBlock|nananananana| minecraft:elytra
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_gen_side.png)|Nocturite generator|Sert à générer des nuggets en Nocturite| minecraft:infested_cobblestone
+|![item](https://github.com/zelytra/Histeria/blob/master/img/elevator_top.png)|Elevator|Permet de voyager de haut en bas| minecraft:infested_chiseled_stone_bricks
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_block.png)|Histerite block|Il permet de crafter le crystal en histerite ainsi que les outils en histerite| minecraft:purpur_block
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_block.png)|Nocturite block|Il permet de crafter le crystal en nocturite| minecraft:purpur_pillar
+|![item](https://github.com/zelytra/Histeria/blob/master/img/chiseled_nether_bricks.png)|Histerite ore|Il se mine uniquement en minage| minecraft:chiseled_nether_bricks
+|![item](https://github.com/zelytra/Histeria/blob/master/img/reinforced_obsidian.png)|Reinforced obsidian|Cette obsidienne résiste aux explosions| minecraft:chiseled_nether_bricks
+|![item](https://github.com/zelytra/Histeria/blob/master/img/honeycomb_block.png)|Lucky block|Permet d'avoir différent loots, bons comme mauvais| minecraft:honeycomb_block
+|![item](https://github.com/zelytra/Histeria/blob/master/img/lootbox_front.png)|Lootbox|C'est dans celle-ci que l'on utilise les différentes clés| minecraft:end_portal_frame
+|![item](https://github.com/zelytra/Histeria/blob/master/img/crushing_table_side.png)|Cobblestone crusher|Les compress de cobble s'utilisent dans celui-ci pour avoir différents loots| minecraft:fletching_table
+|![item](https://github.com/zelytra/Histeria/blob/master/img/cave_block.png)|Cave block|Il permet de voir à travers le sol| minecraft:cracked_nether_bricks

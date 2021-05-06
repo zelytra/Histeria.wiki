@@ -3,27 +3,7 @@
 ## Hammer
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/hammer.png)||
 
-## Hammer
-||||||
-|------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||
-
-## Hammer
-||||||
-|------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||
-
-## Hammer
-||||||
-|------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)||

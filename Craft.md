@@ -28,3 +28,30 @@
 |![item](https://github.com/zelytra/Histeria/blob/master/img/redstone.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/redstone.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_core.png)
 |![item](https://github.com/zelytra/Histeria/blob/master/img/iron_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/redstone.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/iron_ingot.png)||
 
+## Histerite helmet
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_helmet.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+
+## Histerite chestplate
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_chestplate.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)||
+
+## Histerite leggings
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_leggings.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)||
+
+## Histerite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_boots.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)||

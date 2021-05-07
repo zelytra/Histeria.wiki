@@ -71,3 +71,10 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Histeria/blob/master/img/lootbox_front.png)|Lootbox|C'est dans celle-ci que l'on utilise les différentes clés| minecraft:end_portal_frame
 |![item](https://github.com/zelytra/Histeria/blob/master/img/crushing_table_side.png)|Cobblestone crusher|Les compress de cobble s'utilisent dans celui-ci pour avoir différents loots| minecraft:fletching_table
 |![item](https://github.com/zelytra/Histeria/blob/master/img/cave_block.png)|Cave block|Il permet de voir à travers le sol| minecraft:cracked_nether_bricks
+
+# Special
+_*CMD : Custom Model Data_
+
+|Image|Name| CMD*|Vanilla Item  
+|------|------|-----|-----
+|![item](https://github.com/zelytra/Histeria/blob/master/img/next.png)|Next Arrow|3|Rend un total de quatre coeurs| minecraft:stick

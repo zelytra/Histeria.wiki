@@ -25,7 +25,7 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_core.png)|Histerite core|34|Permet de crafter des.. à bah rien en fait| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_stick.png)|Histerite stick|33|Permet de crafter des outils en histerite| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_apple.png)|Histerite apple|29|Octroie un effet d'absorption et de regénération| minecraft:golden_apple
-|![item](https://github.com/zelytra/Histeria/blob/master/img/red_matter.png)|Red matter|50|Allez checker le shop 2 sec...| minecraft:apple
+|![item](https://github.com/zelytra/Histeria/blob/master/img/red_matter.png)|Red matter|50|Allez checker le shop 2 sec...| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_nugget.png)|Nocturite nugget|48|Générée à partir du Nocturite Generator| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_ingot.png)|Nocturite ingot|16|Permet de crafter le block en nocturite| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|Nocturite crystal|7|Permet de crafter le nocturite core| minecraft:phantom_membrane

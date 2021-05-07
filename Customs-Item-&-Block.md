@@ -76,4 +76,4 @@ _*CMD : Custom Model Data_
 
 |Image|Name| CMD*|Vanilla Item  
 |------|------|-----|-----
-|![item](https://github.com/zelytra/Histeria/blob/master/img/next.png)|Next Arrow|3|Rend un total de quatre coeurs| minecraft:stick
+|![item](https://github.com/zelytra/Histeria/blob/master/img/next.png)|Next Arrow|3| minecraft:stick

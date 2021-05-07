@@ -73,7 +73,6 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Histeria/blob/master/img/cave_block.png)|Cave block|Il permet de voir à travers le sol| minecraft:cracked_nether_bricks
 
 # Special
-_*CMD : Custom Model Data_
 
 |Image|Name| CMD*|Vanilla Item  
 |------|------|-----|-----

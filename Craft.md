@@ -1,5 +1,12 @@
 # Custom Craft 
 
+## Histerite nugget
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_ingot.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_nugget.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+
 ## Histerite ingot
 ||||||
 |------|------|-----|-----|----|  
@@ -103,6 +110,62 @@
 |------|------|-----|-----|----|  
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_leggings.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
+
+## Nocturite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
+
+## Histerite sword
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_block.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_block.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_sword.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/histerite_stick.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+
+## Nocturite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
+
+## Nocturite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
+
+## Nocturite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
+
+## Nocturite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
+
+## Nocturite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
+
+## Nocturite boots
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)||
+|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|**➔**|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_boots.png)
 |![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/air.png)|![item](https://github.com/zelytra/Histeria/blob/master/img/nocturite_crystal.png)||
 
 ## Nocturite boots

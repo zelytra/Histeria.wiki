@@ -77,3 +77,9 @@ _*CMD : Custom Model Data_
 |Image|Name| CMD*|Vanilla Item  
 |------|------|-----|-----
 |![item](https://github.com/zelytra/Histeria/blob/master/img/next.png)|Next Arrow|3| minecraft:stick
+
+# Emote
+
+|Image|tag| UTF-8 | 
+|------|------|-----|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/next.png)|:alien|U+9000|

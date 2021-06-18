@@ -82,7 +82,7 @@ _*CMD : Custom Model Data_
 
 |Image|tag| UTF-8 | 
 |------|------|-----|
-|![item](https://github.com/zelytra/Histeria/blob/master/img/alien.png)|:alien|U+9000|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/zrt_alien.png)|:alien|U+9000|
 |![item](https://github.com/zelytra/Histeria/blob/master/img/zrt_non.png)|:non|U+9001|
 |![item](https://github.com/zelytra/Histeria/blob/master/img/zrt_oui.png)|:oui|U+9002|
 |![item](https://github.com/zelytra/Histeria/blob/master/img/zrt_michel.png)|:michel|U+9003|

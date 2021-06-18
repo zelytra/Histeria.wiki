@@ -82,4 +82,14 @@ _*CMD : Custom Model Data_
 
 |Image|tag| UTF-8 | 
 |------|------|-----|
-|![item](https://github.com/zelytra/Histeria/blob/master/img/next.png)|:alien|U+9000|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/alien.png)|:alien|U+9000|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/zrt_non.png)|:non|U+9001|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/zrt_oui.png)|:oui|U+9002|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/zrt_michel.png)|:michel|U+9003|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/spigot.png)|:spigot|U+9004|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/selytra.png)|:selytra|U+9005|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/demigod.png)|:demigod|U+9006|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/monarch.png)|:monarch|U+9007|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/lord.png)|:lord|U+9008|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/java.png)|:java|U+9009|
+|![item](https://github.com/zelytra/Histeria/blob/master/img/bedrock.png)|:bedrock|U+9010|
